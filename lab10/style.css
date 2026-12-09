@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3efef;
+    color: #222222;
+    margin: 20px;
+}
+header, footer {
+    background-color: navy;
+    color: white;
+    padding: 15px;
+}
+nav {
+    background-color: rgb(219, 210, 210);
+    padding: 15px;
+}
+nav a {
+    color: navy;
+    margin-right: 15px;
+}
+article {
+    background-color: white;
+    padding: 20px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
