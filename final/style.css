@@ -1,0 +1,142 @@
+header {
+    background-color: rgb(24, 23, 23);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 3px solid rgb(156, 181, 212);
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    border-top: 3px solid rgb(22, 85, 160);
+}
+
+
+.logo {
+    width: 100px;
+    height: auto;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+section, article, aside {
+    background-color: rgb(66, 87, 114);
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.banner {
+    background-image: url("images/background.png");
+    background-size: cover;
+    padding: 40px 20px;
+}
+
+a {
+    color: rgb(190, 222, 255);
+}
+
+a:hover, a:focus {
+    color: white;
+    text-decoration: underline;
+}
+
+button {
+    background-color: rgb(22, 85, 160);
+    color: white;
+    border: 1px solid white;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+button:hover, button:focus {
+    background-color: rgb(13, 55, 110);
+    outline: 2px solid white;
+}
+
+.sidenav {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: black;
+    overflow-x: hidden;
+    transition: width 0.3s;
+    z-index: 1;
+}
+
+.sidenav a {
+    display: block;
+    padding: 15px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.sidenav a:hover, .sidenav a:focus, .current {
+    background-color: rgb(22, 85, 160);
+    color: white;
+}
+
+.close-button {
+    display: block;
+    margin: 10px 10px 10px auto;
+    font-size: 22px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid white;
+    text-align: left;
+    padding: 10px;
+}
+
+thead {
+    background-color: black;
+}
+
+tbody tr:nth-of-type(even) {
+    background-color: rgb(73, 94, 117);
+}
+
+.table-box {
+    overflow-x: auto;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input, select, textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    font: inherit;
+}
+
+@media (min-width: 750px) {
+    .columns {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .banner {
+        padding: 70px 30px;
+    }
+}

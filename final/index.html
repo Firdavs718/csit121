@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Firdavs Gaming</title>
+    <link rel="icon" href="favicon_io/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <script>
+  function openNav() {
+    document.getElementById("sideNav").style.width = "250px";
+  }
+
+  function closeNav() {
+    document.getElementById("sideNav").style.width = "0";
+  }
+</script>
+</head>
+<body>
+<header>
+    <img src="images/logo.png" alt="Blue game controller with white buttons" class="logo">
+    <h1>Gaming Firdavs</h1>
+    <button class="menu-button" id="menuButton" type="button" onclick="openNav()" aria-controls="sideNav" aria-expanded="false">☰ Menu</button>
+</header>
+<nav id="sideNav" class="sidenav" aria-label="Main navigation">
+    <button class="close-button" id="closeButton" type="button" onclick="closeNav()" aria-label="Close menu">&times;</button>
+  <a href="index.html" class="current" aria-current="page">Home</a>
+  <a href="games.html">Games</a>
+  <a href="ratings.html">Ratings</a>
+  <a href="contact.html">Contact</a>
+</nav>
+<main>
+<section class="banner">
+    <h2>Find what you like</h2>
+    <p>I really enjoy playing video games. On this website I will be sharing games I have played and recommending them to other people.</p>
+</section>
+<div class="columns">
+<section>
+    <h2>My favorite games</h2>
+    <ul><li>Red Dead Redemption 2</li><li>GTA 5</li><li>Ghost of Yotei</li></ul>
+    <p><a href="games.html">Explore the games</a></p>
+</section>
+<aside>
+    <h2>Gaming websites</h2>
+    <p><a href="https://www.playstation.com/">PlayStation official website</a></p>
+    <p><a href="https://www.rockstargames.com/">Rockstar Games official website</a></p>
+</aside>
+</div>
+</main>
+<footer>
+    <p>&copy; 2026 Firdavs. All rights reserved.</p>
+</footer>
+</body>
+</html>
